@@ -1,6 +1,6 @@
 cask "scrobbleup" do
-  version "2.0.0"
-  sha256 "d36a735e8da9b0c4d4723e8df781275365928e259857b124de82da3da4a2606d"
+  version "2.0.1"
+  sha256 "8610a0d91861d3e6bbed8d8a11b5e83b04938663f284330f2449036d42c1e113"
 
   url "https://github.com/netliam/scrobble.up/releases/download/v#{version}/scrobble.up.dmg"
   name "scrobble.up"
